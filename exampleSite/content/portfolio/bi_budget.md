@@ -42,13 +42,11 @@ O projeto Power BI - Budget de Projetos foi desenvolvido para apoiar os gerentes
 
 # Arquitetura da solução
 
-![](/images/BI/diagram_BI_.svg)
+![](/images/BI/PWB/bi_diagrama.svg)
 
 O fluxo começa na extração de dados do ERP SAP; eles são armazenados em uma pasta no SharePoint para que o Power BI possa ter atualizações automáticas agendadas.
 
 Um fluxo no Power Automate extrai dados do realizado para uma tabela Excel que o aplicativo Power Apps disponibiliza quando o CPM vai modelar o forecast mensal e anual do projeto. O líder de projeto adiciona o forecast e o PMO adiciona o budget aprovado em comitê, e os dados são carregados no Power BI para análises.
-
-![](/images/bi_diagrama.svg)
 
 # Power BI
 
@@ -143,6 +141,8 @@ Esta página foi desenvolvida para uma visão anual dos projetos.
   class="sql-image-fullsize01"
   style="max-width: 100% !important; width: auto !important; height: auto !important; display: block; margin: 0 auto;"
 />
+
+
 
 <img
   src="/images/BI/PWB/Budget de projetos_terceira_pagina-negativo.jpeg"
