@@ -1,5 +1,7 @@
 filter:
   - label: SQL
     value: sql
-  - label: RPA
-    value: rpa
+  - label: Automação
+    value: automacao
+  - label: Análise de dados
+    value: analise-de-dados

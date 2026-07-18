@@ -1,7 +1,7 @@
 +++
-categories = ["rpa"]
+categories = ["automacao"]
 coders = []
-date = 2026-05-13T23:00:00Z
+date = 2026-06-12T23:00:00Z
 description = "Pipeline de dados utilizando M (Power Query) para geração de relatórios gerenciais com interação do usuário via Userform (VBA)"
 #github = ["https://github.com/Brunorwell/Production_Order"]
 image = "logos/vba.svg"

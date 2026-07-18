@@ -11,7 +11,7 @@ social:
   gmail: brunorwell12
 about:
   enable: true
-  content: Estou no terceiro ano do meu curso de Ciência da Computação e estagiário de analise de dados na SEG Automotive.
+  content: Estou no terceiro ano do meu curso de Ciência da Computação e estagiário de análise de dados e automação de processos na SEG Automotive com vivência com reuniões gerenciais e contato com áreas de negócio.
   #button:
     #btnText: Find out more
     #URL: "/about"
@@ -21,22 +21,22 @@ skill:
     - title: Power BI
       category: Análise de Dados
       logo: logos/power_bi.png
-      description: Detalhes vindo em breve!
+      description: Projeto disponível na aba de portfólio!
     - title: Python
       category: Análise de Dados
       logo: logos/python.svg
       description: Detalhes vindo em breve!
 
     - title: Power Apps
-      category: RPA
+      category: Automação
       logo: logos/power_apps.png
-      description: Detalhes vindo em breve!
+      description: Projeto disponível na aba de portfólio! Acesse o projeto de Power BI!
     - title: Power Automate
-      category: RPA
+      category: Automação
       logo: logos/power_automate.png
-      description: Detalhes vindo em breve!
+      description: Projeto disponível na aba de portfólio!
     - title: VBA
-      category: RPA
+      category: Automação
       logo: logos/vba.svg
       description: Projeto disponível na aba de portfólio!
 
@@ -62,11 +62,11 @@ hackathons:
       image: https://res.cloudinary.com/samrobbins/image/upload/f_auto,q_auto/v1591793405/stickers/Hack_Cambridge_101_ozoq5d.png
       url: none
 certifications:
-  enable: false
+  enable: true
   item:
-    - title: Microsoft Azure Fundamentals
-      image: https://res.cloudinary.com/samrobbins/image/upload/v1592501459/microsoft-certified-fundamentals-badge_cpcgyn.svg
-      url: https://www.youracclaim.com/badges/b4cf7a86-eb83-478e-bfd0-9f427c3474a0/public_url
+    - title: SQL (Advanced)
+      image: logos/hacker_rank.svg
+      url: https://www.hackerrank.com/certificates/iframe/c13de41ede35
 education:
   enable: true
   item:

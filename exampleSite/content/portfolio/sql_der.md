@@ -1,7 +1,7 @@
 +++
 categories = ["sql"]
 coders = []
-date = 2026-05-13T23:00:00Z
+date = 2026-06-13T23:00:00Z
 description = "Diagrama entidade relacionamento e construção de banco de dados usando SQL Server inspirado no workflow das ordens de produção da empresa The Fini Company."
 github = ["https://github.com/Brunorwell/Production_Order"]
 image = "/logos/sql1.png"
