@@ -24,6 +24,8 @@ name = "Power Automate"
 logo = "/logos/vba3.svg"
 +++
 
+> **Nota:** Os prints de tela e GIFs apresentados nesta **documentação utilizam dados fictícios**. As nomenclaturas internas da SEG Automotive também foram alteradas para preservar informações confidenciais.
+
 # Breve contexto
 
 O projeto Power BI - Budget de Projetos foi desenvolvido para apoiar os gerentes de projeto da SEG Automotive Brasil na análise e no acompanhamento do budget dos projetos. Um processo que antes era descentralizado em planilhas Excel e transações no SAP passou a ser centralizado, com o propósito de atender às necessidades específicas do time.
