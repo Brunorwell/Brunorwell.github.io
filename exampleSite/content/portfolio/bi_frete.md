@@ -100,8 +100,8 @@ Visão do custo e do volume movimentado, com filtros por tipo de movimento, regi
   style="max-width: 100% !important; width: auto !important; height: auto !important; display: block; margin: 0 auto;"
 />
 
-1. **Custo previsto por mês:** evolução mensal da entrada e da saída, com os picos de sazonalidade (Dia das Mães e Natal).
-2. **Custo por kg por estado:** Norte e Nordeste concentram os maiores custos por kg, pela distância do CD.
+1. **Custo previsto por mês:** evolução mensal da entrada e da saída.
+2. **Custo por kg por estado:** Custo por kg por unidade federativa.
 3. **Custo previsto por transportadora:** participação de cada transportadora no custo total.
 
 ## Fluxo de Pagamento
@@ -126,5 +126,5 @@ Acompanhamento do pagamento às transportadoras, do pedido de frete ao pagamento
 ### Gráficos
 
 1. **Fretes por etapa:** em que ponto do fluxo os fretes estão parados.
-2. **Divergência por transportadora:** quem mais cobra acima da tabela. Cobranças divergentes travam a conferência e atrasam o pagamento.
+2. **Divergência por transportadora:** quem mais cobra acima da tabela.
 3. **Tempo médio de cada etapa por transportadora:** onde está o gargalo no ciclo de cada transportadora.
